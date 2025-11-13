@@ -1,68 +1,132 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina Daniel Barbieri</title>
+    <meta name="description" content="Perfil profissional e links do desenvolvedor Daniel Barbieri, com destaques, tecnologias e currículo.">
+    <meta name="theme-color" content="#f97316">
+    <title>Daniel Barbieri • Desenvolvedor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-   
+    <div id="container">
+        <header id="profile">
+            <img src="./assets/avatar.png" alt="Foto de Daniel Barbieri sorrindo">
+            <div class="profile-text">
+                <p class="profile-name">Daniel Barbieri</p>
+                <p class="profile-role">Engenheiro de Software Jr • Cloud & IA Enthusiast</p>
+                <p class="profile-location">Juiz de Fora • MG • Brasil</p>
+            </div>
+            <div id="switch">
+                <button id="theme-toggle" type="button" aria-label="Alternar tema" aria-pressed="false"></button>
+                <span aria-hidden="true"></span>
+            </div>
+        </header>
 
-  <div id="container">
-    <div id="profile">
-        <img src="./assets/avatar.png" alt="Foto de Daniel">
-        <p><strong>Daniel Barbieri Dev</strong></p>
-        <p><strong>Engenheiro de Software Jr</strong></p>
-    </div>
-    <div id="switch" onclick="toggleMode()">
-        <button></button>
-        <span></span>
-    </div>
-    
-    <ul>
-        <li>
-            <a href="./pagina2/index.html" target="_blank">Curriculum On-Line</a>
-        </li>
+        <main>
+            <section aria-labelledby="quick-links-title" class="card">
+                <h2 id="quick-links-title">Links rápidos</h2>
+                <ul class="link-list">
+                    <li><a href="./pagina2/index.html" target="_blank" rel="noopener">Currículo em Português</a></li>
+                    <li><a href="./paginaEnglish/index.html" target="_blank" rel="noopener">Resume in English</a></li>
+                    <li><a href="https://www.linkedin.com/in/daniel-barbieri-4990462a/" target="_blank" rel="noopener">Perfil no LinkedIn</a></li>
+                    <li><a href="https://github.com/DanielBarbieri21" target="_blank" rel="noopener">Projetos no GitHub</a></li>
+                </ul>
+            </section>
 
-        <li>
-            <a href="https://www.linkedin.com/in/daniel-barbieri-4990462a/" target="_blank">Linkedin</a>
-        </li>
+            <section aria-labelledby="about-title" class="card">
+                <h2 id="about-title">Sobre</h2>
+                <p>
+                    Profissional multidisciplinar com sólida formação em Administração e Ciências Econômicas, em transição de carreira 
+                    para Tecnologia da Informação. Atualmente aprofundando conhecimentos através de múltiplas formações simultâneas: 
+                    Pós-Graduação em Big Data e Ciência Analítica (Yale via EDX), Engenharia de Software (7º período), Análise e 
+                    Desenvolvimento de Sistemas (4º período) e Big Data e Ciência Analítica (4º período). Foco principal em Cloud 
+                    Computing e Inteligência Artificial. Minha trajetória diversificada, incluindo experiências em mecânica, culinária, 
+                    finanças e engenharia civil, proporciona uma visão de negócios ampla e capacidade única de resolver problemas 
+                    complexos de forma criativa.
+                </p>
+            </section>
 
-        <li>
-            <a href="https://github.com/DanielBarbieri21" target="_blank">Portifolio no Github</a>
-        </li>
+            <section aria-labelledby="highlights-title" class="card highlights">
+                <h2 id="highlights-title">Destaques</h2>
+                <div class="highlight-grid">
+                    <article class="highlight-item">
+                        <h3>Cloud & Dados</h3>
+                        <p>AWS Cloud Practitioner, Oracle OCI Generative e experiência com estratégias de migração e otimização de custos.</p>
+                    </article>
+                    <article class="highlight-item">
+                        <h3>Desenvolvimento</h3>
+                        <p>Formação em Engenharia de Software com projetos em Python, Java, .NET, JavaScript e frameworks modernos.</p>
+                    </article>
+                    <article class="highlight-item">
+                        <h3>Gestão & Operações</h3>
+                        <p>Mais de 10 anos liderando times, processos e infraestrutura de TI em operações de venda e distribuição.</p>
+                    </article>
+                </div>
+            </section>
 
-        <li>
-            <a href="https://www.instagram.com/danielbarbieri21/" target="_blank">instagram</a>
-        </li>
-    </ul>
-    <div id="social-links">
-        <a href="https://www.instagram.com/danielbarbieri21/" target="_blank">
-            <ion-icon name="logo-instagram"></ion-icon>
-        </a>
-        
-        <a href="https://www.facebook.com/dibarbieri" target="_blank">
-            <ion-icon name="logo-facebook"></ion-icon>
-        </a>
+            <section aria-labelledby="tech-title" class="card tech-stack">
+                <h2 id="tech-title">Principais tecnologias</h2>
+                <ul class="chip-list">
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>C# / .NET</li>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>Springboot</li>
+                    <li>Flutter</li>
+                    <li>HTML/CSS</li>
+                    <li>Bootstrap</li>
+                    <li>AWS</li>
+                    <li>Oracle Cloud</li>
+                    <li>IBM Cloud</li>
+                    <li>Docker</li>
+                    <li>Kubernetes</li>
+                    <li>PostgreSQL</li>
+                    <li>MongoDB</li>
+                    <li>SQL Server</li>
+                    <li>Power BI</li>
+                    <li>Git/GitHub</li>
+                    <li>Linux</li>
+                    <li>Scrum</li>
+                </ul>
+            </section>
 
-        <a href="https://github.com/DanielBarbieri21" target="_blank">
-            <ion-icon name="logo-github"></ion-icon>
-        </a>
+            <section aria-labelledby="contact-title" class="card contact">
+                <h2 id="contact-title">Contato</h2>
+                <p>Disponível para oportunidades em tecnologia, projetos de migração para nuvem e consultoria em dados.</p>
+                <a class="cta" href="mailto:dibarbieri21@gmail.com">dibarbieri21@gmail.com</a>
+                <a class="cta secondary" href="https://wa.me/5532991186728" target="_blank" rel="noopener">Falar via WhatsApp</a>
+            </section>
+        </main>
 
-        <a href="https://www.linkedin.com/in/daniel-barbieri-4990462a/" target="_blank">
-            <ion-icon name="logo-linkedin"></ion-icon>
-        </a>
-    </div>
+        <nav id="social-links" aria-label="Redes sociais">
+            <a href="https://www.instagram.com/danielbarbieri21/" target="_blank" rel="noopener" aria-label="Instagram">
+                <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+            <a href="https://www.facebook.com/dibarbieri" target="_blank" rel="noopener" aria-label="Facebook">
+                <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+            <a href="https://github.com/DanielBarbieri21" target="_blank" rel="noopener" aria-label="GitHub">
+                <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a href="https://www.linkedin.com/in/daniel-barbieri-4990462a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+        </nav>
+
         <footer>
-            Created by Daniel Barbieri Dev ©
+            <small>© <span id="year"></span> Daniel Barbieri • Criado com HTML, CSS e JavaScript</small>
         </footer>
-   </div> 
-   <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-   <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-<script src="./script.js" defer ></script>
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="./script.js" defer></script>
 </body>
 </html>
