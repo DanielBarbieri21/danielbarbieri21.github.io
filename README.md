@@ -134,7 +134,18 @@ Sugestões e feedback são sempre bem-vindos! Se você encontrar algum problema 
 
 <div align="center">
 
-**Desenvolvido com ❤️ por Daniel Barbieri**
+---
+
+🛠️ **Software desenvolvido por Daniel Barbieri**  
+Engenheiro de Software | Full Stack Developer  
+
+Código construído com foco em eficiência, organização, escalabilidade e boas práticas de desenvolvimento.
+
+🌐 GitHub: https://github.com/DanielBarbieri21  
+💼 LinkedIn: https://www.linkedin.com/in/daniel-barbieri-4990462a/
+
+---
+
 
 ⭐ Se este projeto foi útil para você, considere dar uma estrela!
 
